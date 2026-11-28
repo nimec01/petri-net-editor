@@ -75,7 +75,7 @@ function setMode(m: EditorMode) {
           @zoom-out="petriNet!.zoomOut()"
           @zoom-to-fit="petriNet!.zoomToFit()"
           @apply-layout="(type) => petriNet!.applyLayout(type)"
-          @toggle-extensions="extensions!.toggleDrawer()"
+          @open-extensions-menu="extensions!.toggleDrawer()"
         />
       </div>
 
