@@ -4,6 +4,7 @@ import type { EditorMode, LayoutType } from '~/types/petri-net';
 import IconFitScreen from '~icons/tabler/arrows-diagonal';
 import IconFire from '~icons/tabler/bolt';
 import IconLayout from '~icons/tabler/layout-grid';
+import IconPuzzle from '~icons/tabler/puzzle';
 import IconZoomIn from '~icons/tabler/zoom-in';
 import IconZoomOut from '~icons/tabler/zoom-out';
 
@@ -20,7 +21,7 @@ const emit = defineEmits<{
   'zoomOut': [];
   'zoomToFit': [];
   'applyLayout': [type: LayoutType];
-  'toggleExtensions': [];
+  'openExtensionsMenu': [];
 }>();
 
 const editModes: { id: EditorMode; icon: Component; iconSize?: number; label: string }[] = [
@@ -136,6 +137,15 @@ function toggleFireMode(currentMode: EditorMode) {
         </li>
       </ul>
     </div>
-    <EditorExtensionButton :open="extensionsOpen" @toggle="emit('toggleExtensions')" />
+    <div class="tooltip tooltip-bottom" data-tip="Extensions">
+      <button
+        class="btn btn-sm shadow-lg"
+        aria-label="Toggle extensions drawer"
+        data-testid="extensions-toggle"
+        @click="emit('openExtensionsMenu')"
+      >
+        <IconPuzzle />
+      </button>
+    </div>
   </div>
 </template>
