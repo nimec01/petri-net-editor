@@ -11,7 +11,7 @@ shellEmulator: true
 overrides:
   '@nuxt/cli@4.0.1': 4.1.1
   brace-expansion@>=4.0.0 <5.0.12: ^5.0.12
-  cross-spawn@>=7.0.0 <7.1.1: ^7.1.1
+  cross-spawn@>=7.0.0 <7.1.1: ^8.0.0
   glob@>=9.0.0 <=14.0.1: ^15.0.0
   katex@>=0.11.0 <0.18.2: ^0.19.0
   launch-editor@<=2.14.1: ^2.14.2
