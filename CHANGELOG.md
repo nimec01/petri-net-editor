@@ -1,5 +1,13 @@
 # petri-net-editor
 
+## 0.4.1
+
+### Patch Changes
+
+- 2221f09: Update non major updates
+- 7e86e89: Update dependency fflate to v0.8.4
+- 8b5a840: Fix vulnerable packages
+
 ## 0.4.0
 
 ### Minor Changes
